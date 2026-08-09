@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+#checkout-item::-webkit-scrollbar{
+    display: none;
+}
+
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+
+.Toastify__toast-theme--dark {
+  --toastify-icon-color-success: #ffffff;
+}
+.Toastify__progress-bar {
+  background: #fff !important;
+}
+
+
+.Toastify__close-button {
+  color: #fff !important;
+  opacity: 1;
+}
